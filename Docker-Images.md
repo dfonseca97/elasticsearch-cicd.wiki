@@ -36,3 +36,6 @@ This structure configures an initial user, named admin, that can be used to acce
 
 This image is built using an Alpine base with the purpose of being lightweight. The needed Java Development Kit is installed and the Java environment variables are configured. This application was created using Gradle. Taking advantage of this we can use the gradlew script to skip installing gradle on our image ourselves. This script downloads everything needed to execute the project's targets. When the container runs a special script, run_job.sh runs. This adds the build job inside our Jenkins server.
 
+## Test Dockerfile
+
+This Dockerfile is similar to the Spring App Dockerfile. Since it is for testing it does not need to connect to our jenkins container. If any testing specific dependencies are needed they can be added to this file.
