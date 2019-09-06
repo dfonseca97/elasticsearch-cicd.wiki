@@ -31,7 +31,7 @@ jenkins/
 This structure configures an initial user, named admin, that can be used to access to Jenkins. Users on this custom build have minimal permissions. The elastic_search folder is our base project with a .groovy file with the pipeline information for our project. This is executed automatically when the project is run.
 
 Image: https://cloud.docker.com/u/dafg/repository/docker/dafg/jenkins
-
+Tutorial: https://www.linkedin.com/pulse/build-custom-jenkins-2-docker-image-konstantinos-demiris
 ## Spring Application Dockerfile
 
 ![](https://javatutorial.net/wp-content/uploads/2017/12/spring-featured-image.png)
