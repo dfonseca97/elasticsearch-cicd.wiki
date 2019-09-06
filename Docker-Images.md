@@ -30,11 +30,15 @@ jenkins/
 
 This structure configures an initial user, named admin, that can be used to access to Jenkins. Users on this custom build have minimal permissions. The elastic_search folder is our base project with a .groovy file with the pipeline information for our project. This is executed automatically when the project is run.
 
+Image: https://cloud.docker.com/u/dafg/repository/docker/dafg/jenkins
+
 ## Spring Application Dockerfile
 
 ![](https://javatutorial.net/wp-content/uploads/2017/12/spring-featured-image.png)
 
 This image is built using an Alpine base with the purpose of being lightweight. The needed Java Development Kit is installed and the Java environment variables are configured. This application was created using Gradle. Taking advantage of this we can use the gradlew script to skip installing gradle on our image ourselves. This script downloads everything needed to execute the project's targets. When the container runs a special script, run_job.sh runs. This adds the build job inside our Jenkins server.
+
+Image: https://cloud.docker.com/u/dafg/repository/docker/dafg/elasticsearch
 
 ## Test Dockerfile
 
